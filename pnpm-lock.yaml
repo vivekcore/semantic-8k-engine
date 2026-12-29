@@ -266,7 +266,7 @@ importers:
 
   packages/typescript-config: {}
 
-  worker/python-worker: {}
+  worker: {}
 
 packages:
 

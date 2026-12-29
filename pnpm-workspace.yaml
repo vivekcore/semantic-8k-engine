@@ -1,7 +1,7 @@
 packages:
   - frontend
   - backend
-  - worker/*
+  - worker
   - packages/*
 allowBuilds:
   esbuild: false
